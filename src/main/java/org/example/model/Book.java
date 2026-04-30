@@ -1,0 +1,28 @@
+package org.example.model;
+
+public class Book extends LibraryItem  {
+
+    private String author;
+    private String isbn;
+
+    public Book(String id, String title, int publicationYear, String author, String isbn){
+        super(id, title, publicationYear);
+        this.author = author;
+        this.isbn = isbn;
+    }
+
+    public String getAuthor(){
+        return author;
+    }
+
+    public String getIsbn(){
+        return isbn;
+    }
+
+    @Override
+    public String getDescription(){
+        return "Book : " + getTitle() + " - " + author;
+    }
+
+
+}
